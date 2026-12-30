@@ -1,0 +1,214 @@
+/* ============================================
+   MY DRAFTS PAGE STYLES
+   ============================================ */
+
+.drafts-filters {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+}
+
+.drafts-search {
+  flex: 1;
+  min-width: 240px;
+  position: relative;
+}
+
+.drafts-search .search-icon {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-tertiary);
+}
+
+.drafts-search .input-rti {
+  padding-left: 44px;
+}
+
+.drafts-filter-tabs {
+  display: flex;
+  gap: 4px;
+  background: var(--bg-lighter);
+  border-radius: var(--radius-full);
+  padding: 4px;
+}
+
+.filter-tab {
+  padding: 8px 20px;
+  border: none;
+  background: none;
+  border-radius: var(--radius-full);
+  font-family: var(--font-family);
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.filter-tab.active {
+  background: var(--bg-white);
+  color: var(--text-primary);
+  box-shadow: var(--shadow-sm);
+  font-weight: 600;
+}
+
+/* --- Drafts Grid --- */
+.drafts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+  gap: 20px;
+}
+
+.draft-card {
+  background: var(--bg-white);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  transition: all var(--transition-base);
+}
+
+.draft-card:hover {
+  box-shadow: var(--shadow-card-hover);
+  transform: translateY(-2px);
+}
+
+.draft-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.draft-card-title {
+  font-size: var(--font-size-base) !important;
+  font-weight: 600;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.draft-card-authority {
+  font-size: 13px !important;
+  color: var(--color-royal-blue) !important;
+  margin-bottom: 8px !important;
+  font-weight: 500;
+}
+
+.draft-card-requirement {
+  font-size: var(--font-size-sm) !important;
+  color: var(--text-secondary) !important;
+  line-height: 1.6 !important;
+  margin-bottom: 14px !important;
+}
+
+.draft-card-meta {
+  display: flex;
+  gap: 16px;
+  font-size: 12px;
+  color: var(--text-tertiary);
+  margin-bottom: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.draft-card-meta span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.draft-card-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.draft-delete-btn {
+  background: none;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-sm);
+  padding: 8px 10px;
+  cursor: pointer;
+  color: var(--text-tertiary);
+  transition: all var(--transition-fast);
+}
+
+.draft-delete-btn:hover {
+  color: var(--color-error);
+  border-color: var(--color-error);
+  background: var(--color-error-light);
+}
+
+.delete-confirm {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.confirm-yes, .confirm-no {
+  background: none;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-sm);
+  padding: 4px 12px;
+  font-size: 12px;
+  cursor: pointer;
+  font-family: var(--font-family);
+  font-weight: 500;
+}
+
+.confirm-yes {
+  color: var(--color-error);
+  border-color: var(--color-error);
+}
+
+.confirm-yes:hover {
+  background: var(--color-error);
+  color: white;
+}
+
+.confirm-no {
+  color: var(--text-secondary);
+}
+
+/* --- Empty State --- */
+.drafts-empty {
+  text-align: center;
+  padding: 80px 20px;
+  color: var(--text-tertiary);
+}
+
+.drafts-empty svg {
+  margin-bottom: 20px;
+  opacity: 0.3;
+}
+
+.drafts-empty h4 {
+  margin-bottom: 8px;
+  color: var(--text-secondary);
+}
+
+.drafts-empty p {
+  font-size: var(--font-size-sm) !important;
+  margin-bottom: 24px;
+}
+
+@media (max-width: 575px) {
+  .drafts-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .drafts-filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .drafts-search {
+    min-width: 100%;
+  }
+}

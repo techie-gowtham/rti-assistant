@@ -1,0 +1,311 @@
+/* ============================================
+   DRAFT PREVIEW & EDITOR STYLES
+   ============================================ */
+
+/* --- Document Style --- */
+.draft-document {
+  background: var(--bg-white);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  padding: 40px;
+  box-shadow: var(--shadow-sm);
+}
+
+.draft-doc-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 32px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid var(--color-royal-blue);
+}
+
+.draft-doc-header h4 {
+  margin: 0;
+}
+
+.draft-section {
+  margin-bottom: 28px;
+}
+
+.draft-section-title {
+  font-size: var(--font-size-xs) !important;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-royal-blue);
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.draft-field {
+  display: flex;
+  gap: 8px;
+  padding: 6px 0;
+  font-size: var(--font-size-sm);
+}
+
+.draft-field-label {
+  color: var(--text-tertiary);
+  min-width: 100px;
+  flex-shrink: 0;
+}
+
+.draft-text {
+  font-size: var(--font-size-sm) !important;
+  color: var(--text-primary) !important;
+  line-height: 1.7 !important;
+}
+
+.draft-questions {
+  padding-left: 20px;
+  margin: 0;
+}
+
+.draft-questions li {
+  font-size: var(--font-size-sm);
+  color: var(--text-primary);
+  padding: 8px 0;
+  line-height: 1.7;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.draft-questions li:last-child {
+  border-bottom: none;
+}
+
+.draft-doc-footer {
+  margin-top: 32px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-light);
+}
+
+/* --- Quality Panel --- */
+.quality-panel {
+  background: var(--bg-white);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  box-shadow: var(--shadow-sm);
+  position: sticky;
+  top: 100px;
+}
+
+.quality-title {
+  font-size: var(--font-size-base) !important;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.quality-items {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.quality-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  background: var(--bg-lighter);
+  border-radius: var(--radius-md);
+}
+
+.quality-label {
+  font-size: var(--font-size-sm);
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.quality-value {
+  display: flex;
+  align-items: center;
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+}
+
+.quality-success { color: var(--color-success); }
+.quality-info { color: var(--color-info); }
+.quality-warning { color: var(--color-warning); }
+
+.quality-note {
+  display: flex;
+  gap: 12px;
+  padding: 16px;
+  background: var(--color-warning-light);
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(245, 158, 11, 0.15);
+  margin-bottom: 24px;
+}
+
+.quality-note svg {
+  color: var(--color-warning);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.quality-note p {
+  font-size: 13px !important;
+  color: var(--text-secondary) !important;
+  margin: 0;
+  line-height: 1.5 !important;
+}
+
+.quality-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* --- Draft Editor Specific --- */
+.editor-document {
+  background: var(--bg-white);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  padding: 40px;
+  box-shadow: var(--shadow-sm);
+}
+
+.editor-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 20px;
+  background: var(--bg-white);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.editor-toolbar .btn-rti-primary,
+.editor-toolbar .btn-rti-secondary {
+  padding: 10px 20px;
+  font-size: var(--font-size-sm);
+}
+
+.editor-section {
+  margin-bottom: 28px;
+}
+
+.editor-section-title {
+  font-size: var(--font-size-xs) !important;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-royal-blue);
+  margin-bottom: 14px;
+  font-weight: 600;
+}
+
+.editor-field {
+  margin-bottom: 16px;
+}
+
+.editor-field label {
+  font-size: 12px;
+  color: var(--text-tertiary);
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 500;
+}
+
+.editor-field input,
+.editor-field textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-family);
+  font-size: var(--font-size-sm);
+  transition: all var(--transition-fast);
+  outline: none;
+}
+
+.editor-field input:focus,
+.editor-field textarea:focus {
+  border-color: var(--color-royal-blue);
+  box-shadow: 0 0 0 3px rgba(26, 86, 219, 0.08);
+}
+
+.question-item {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.question-number {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--color-royal-blue-light);
+  color: var(--color-royal-blue);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 700;
+  flex-shrink: 0;
+  margin-top: 8px;
+}
+
+.question-item textarea {
+  flex: 1;
+  min-height: 60px;
+}
+
+.question-remove {
+  background: none;
+  border: none;
+  color: var(--color-error);
+  cursor: pointer;
+  padding: 8px;
+  border-radius: var(--radius-sm);
+  transition: all var(--transition-fast);
+  margin-top: 6px;
+}
+
+.question-remove:hover {
+  background: var(--color-error-light);
+}
+
+.add-question-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background: var(--color-royal-blue-50);
+  color: var(--color-royal-blue);
+  border: 1px dashed var(--color-royal-blue);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  font-family: var(--font-family);
+  width: 100%;
+  justify-content: center;
+  transition: all var(--transition-fast);
+}
+
+.add-question-btn:hover {
+  background: var(--color-royal-blue-light);
+}
+
+@media (max-width: 575px) {
+  .draft-document,
+  .editor-document {
+    padding: 24px 20px;
+  }
+
+  .quality-panel {
+    position: static;
+    padding: 24px 20px;
+  }
+
+  .draft-field {
+    flex-direction: column;
+    gap: 2px;
+  }
+}

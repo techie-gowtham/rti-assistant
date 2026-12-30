@@ -1,0 +1,112 @@
+/* ============================================
+   FOOTER STYLES
+   ============================================ */
+
+.footer-rti {
+  background: var(--color-navy);
+  color: var(--text-on-navy);
+  padding: 80px 0 0;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.footer-rti .brand-icon {
+  width: 42px;
+  height: 42px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.footer-brand-name {
+  font-size: var(--font-size-lg);
+  font-weight: 700;
+  color: var(--text-white);
+  line-height: 1.2;
+}
+
+.footer-brand-tagline {
+  font-size: 12px;
+  color: var(--text-on-navy);
+  opacity: 0.7;
+}
+
+.footer-description {
+  font-size: var(--font-size-sm) !important;
+  color: var(--text-on-navy) !important;
+  line-height: 1.7 !important;
+  opacity: 0.8;
+}
+
+.footer-heading {
+  color: var(--text-white) !important;
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 20px;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  color: var(--text-on-navy);
+  font-size: var(--font-size-sm);
+  opacity: 0.75;
+  transition: all var(--transition-fast);
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: var(--text-white);
+  opacity: 1;
+}
+
+.footer-disclaimer {
+  font-size: 13px !important;
+  color: var(--text-on-navy) !important;
+  opacity: 0.65;
+  line-height: 1.7 !important;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  margin-top: 60px;
+  padding: 24px 0;
+  text-align: center;
+}
+
+.footer-bottom p {
+  font-size: 13px;
+  color: var(--text-on-navy);
+  opacity: 0.5;
+  margin: 0;
+}
+
+@media (max-width: 575px) {
+  .footer-rti {
+    padding-top: 48px;
+  }
+
+  .footer-bottom {
+    margin-top: 36px;
+  }
+}
